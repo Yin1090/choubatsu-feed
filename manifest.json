@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "feed_version": "2026.12.26.0144",
+  "updated_at": "2026-12-26T01:44:51.941343300+00:00",
+  "app_version": "7.1.0",
+  "apk_download_url": "",
+  "apk_sha256": "",
+  "win_update_url": "",
+  "win_update_sha256": "",
+  "win_setup_url": "",
+  "changelog": [
+    "Bản phát hành sớm (4 chương đã dịch, 18,403 từ tiếng Việt): chuẩn Wings Books, đầy đủ nhãn thoại & POV. Các chương còn lại giữ nguyên nguồn gốc Nhật để dịch tiếp."
+  ],
+  "library_sha256": "fc7c254a7d0ef657557fdd9e5fae05bb1e62fed727ce9b05d7bee8879aa5b42c",
+  "total_bytes": 769022,
+  "encrypted": "CHMR2",
+  "owner_verifier": "Q0hNVjEBNqXq4u7Sw+Ez8zHYvkODUwT2C1llHpbGwrZR5u8Ky2E4Y8iS6U1LcOzvPhIRa29GNDoozthC/aj6ws5/ujZG9LI=",
+  "files": [
+    {
+      "path": "library.json",
+      "sha256": "fc7c254a7d0ef657557fdd9e5fae05bb1e62fed727ce9b05d7bee8879aa5b42c",
+      "size": 3491,
+      "kind": "library"
+    },
+    {
+      "path": "books/vol1/chapters/ep001.json",
+      "sha256": "6d603926f4df19765be4a8f6c69f86912ec09f3e406fd2496359cfe2c0e6b9cb",
+      "size": 146541,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep001"
+    },
+    {
+      "path": "books/vol1/chapters/ep002.json",
+      "sha256": "3735cec84f47a965c42d5d544a8170315ed605b65c66b9d89bc1814ba37a7d11",
+      "size": 96031,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep002"
+    },
+    {
+      "path": "books/vol1/chapters/ep005.json",
+      "sha256": "9fc0263f91cbd4adffb25efcf4159eb447299908f9d480c50e8c53f3b67a2f58",
+      "size": 73774,
+      "kind": "chapter",
+      "volume": 1,
+      "chapter_id": "ep005"
+    },
+    {
+      "path": "assets/vol1/cover.jpg",
+      "sha256": "2b9223f70536e661904f6b52564ebc91083844174812d3e6fd39c5a5fbfb7d6e",
+      "size": 197078,
+      "kind": "asset",
+      "volume": 1
+    },
+    {
+      "path": "books/vol1/meta.json",
+      "sha256": "1a8e4ba77ceb75420202f732f82aaaf2629738386f62ed1cbf408df1fcc2eb73",
+      "size": 3361,
+      "kind": "meta",
+      "volume": 1
+    },
+    {
+      "path": "books/vol2/chapters/ep021.json",
+      "sha256": "5759fe4364d7b3e763cff19e06e6e4f8ef28b4d491ff08221bc8e9a5235e8d56",
+      "size": 57697,
+      "kind": "chapter",
+      "volume": 2,
+      "chapter_id": "ep021"
+    },
+    {
+      "path": "assets/vol2/cover.jpg",
+      "sha256": "825453b0f59c059633a1685b38a3cd2537bda6075b70674a2b90ecf68ef6d73d",
+      "size": 189115,
+      "kind": "asset",
+      "volume": 2
+    },
+    {
+      "path": "books/vol2/meta.json",
+      "sha256": "07f240b2d2f4c58492da1b554fc23bd62009b1d17255acf1a6505b8ac7de4357",
+      "size": 1934,
+      "kind": "meta",
+      "volume": 2
+    }
+  ]
+}
